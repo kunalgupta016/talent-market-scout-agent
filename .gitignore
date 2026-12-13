@@ -14,6 +14,9 @@ env/
 Joveo_Talent_Agent_Assessment.pdf
 *.pdf
 *.zip
+INTERVIEW_GUIDE.md
+joveo.zip
+WRITEUP.md
 
 # Test cache
 .pytest_cache/
@@ -23,3 +26,6 @@ Joveo_Talent_Agent_Assessment.pdf
 .idea/
 .DS_Store
 Thumbs.db
+
+
+
