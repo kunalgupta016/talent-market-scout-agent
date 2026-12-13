@@ -21,6 +21,10 @@ WRITEUP.md
 # Test cache
 .pytest_cache/
 
+# Local-only notes / separate submission docs
+INTERVIEW_GUIDE.md
+WRITEUP.md
+
 # IDE / OS
 .vscode/
 .idea/
