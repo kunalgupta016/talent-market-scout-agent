@@ -1,0 +1,45 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The talent market for Data Analysts in Bangalore shows active demand across 29 deduplicated postings, though salary disclosure remains limited at 10.3%. Core technical requirements heavily center around SQL and Power BI.",
+  "insights": [
+    {
+      "category": "demand",
+      "finding": "There is a solid volume of 29 deduplicated postings for Data Analyst roles in Bangalore.",
+      "confidence": "High",
+      "supporting_postings": 29
+    },
+    {
+      "category": "compensation",
+      "finding": "Only 3 out of 29 postings disclosed salary details, showing a median annual compensation of 1450000 INR with a range from 1100000 to 1600000 INR.",
+      "confidence": "Low",
+      "supporting_postings": 3
+    },
+    {
+      "category": "skills",
+      "finding": "SQL and Power BI are the most frequently requested skills, each appearing in 3 postings.",
+      "confidence": "Low",
+      "supporting_postings": 3
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "1100000 to 1600000 INR annual",
+    "top_skills_to_lead": [
+      "SQL",
+      "Power BI",
+      "Python"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "While demand is high with 29 postings, low salary transparency and specialized role variations make sourcing targeted talent competitive.",
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_analysed": 29,
+    "search_retries_used": 0,
+    "assumptions": [
+      "Assumed that skill frequency counts directly correlate with employer priority based on the provided dataset."
+    ]
+  }
+}

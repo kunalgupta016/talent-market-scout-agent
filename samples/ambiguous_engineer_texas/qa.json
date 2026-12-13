@@ -1,0 +1,10 @@
+{
+  "questions_asked": [
+    "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?",
+    "Which city or metro area in Texas should the candidate be located in?"
+  ],
+  "answers_given": [
+    "Software Engineer",
+    "Austin, TX"
+  ]
+}

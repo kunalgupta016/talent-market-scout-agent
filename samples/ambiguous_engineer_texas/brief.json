@@ -1,0 +1,54 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, TX",
+  "summary": "The talent market for Software Engineers in Austin, TX exhibits strong activity with 25 deduplicated postings analysed, all featuring fully disclosed compensation. The market skews heavily toward infrastructure, search, AI platforms, and senior levels, presenting a competitive landscape for talent.",
+  "insights": [
+    {
+      "category": "demand",
+      "finding": "Market demand is supported by 25 analyzed postings featuring key employers such as Elastic, IBM, and Oracle Corporation.",
+      "confidence": "High",
+      "supporting_postings": 25
+    },
+    {
+      "category": "compensation",
+      "finding": "Compensation data based on 25 disclosed postings shows an annual median salary of $164,913.60 with a range from $96,039.34 to $230,000.00.",
+      "confidence": "High",
+      "supporting_postings": 25
+    },
+    {
+      "category": "skills",
+      "finding": "Top requested technical skills include C++ appearing in 4 postings, Python in 3 postings, and Linux in 3 postings.",
+      "confidence": "Low",
+      "supporting_postings": 4
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "salary_band": "USD 127,797 - 201,165 annual",
+    "top_skills_to_lead": [
+      "C++",
+      "Python",
+      "Linux",
+      "TypeScript",
+      "Java"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "High demand for senior and specialized infrastructure roles with a competitive salary benchmark makes the market challenging to navigate.",
+  "run_notes": {
+    "questions_asked": [
+      "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?",
+      "Which city or metro area in Texas should the candidate be located in?"
+    ],
+    "answers_given": [
+      "Software Engineer",
+      "Austin, TX"
+    ],
+    "postings_analysed": 25,
+    "search_retries_used": 0,
+    "assumptions": [
+      "Assumed standard annual salary period based on disclosed statistics.",
+      "Assumed skill counts reflect the sample of 25 postings accurately."
+    ]
+  }
+}
